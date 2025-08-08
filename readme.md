@@ -34,8 +34,8 @@ string - As in the example below. This is drawn as wrapped text, no word splitti
 **OR AN ARRAY OF ANY COMBO OF THE ABOVE**
 If you provide an array we automatically put each item on its own line, as such if you need to manually new line text, this is a way of doing that.
 ```
-import { PDFDocument } from 'pdf-lib';
-import { drawTable } from 'pdf-lib-draw-table';
+import { PDFDocument, rgb } from 'pdf-lib';
+import { drawTable } from 'pdf-lib-draw-table-beta';
 import fs from 'fs';
 
 (async () => {
